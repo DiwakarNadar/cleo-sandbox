@@ -1,5 +1,5 @@
 ---
-title: Old Smoke Title
+title: "Cleo Git-Content \u2014 Verified Live"
 description: this sibling field must stay byte-identical
 ---
 
