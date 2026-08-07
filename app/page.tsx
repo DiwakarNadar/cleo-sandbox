@@ -1,3 +1,9 @@
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "Cleo Sandbox — Verified by Cleo",
+};
+
 export default function HomePage() {
   return (
     <main>
